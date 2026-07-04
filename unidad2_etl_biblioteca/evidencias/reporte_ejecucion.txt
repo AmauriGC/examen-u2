@@ -1,0 +1,14 @@
+REPORTE DE EJECUCION - ETL PRESTAMOS BIBLIOTECA
+=======================================================
+Nombre del alumno: Cristian Amauri Gonzaga Castañeda
+Grupo: 9A
+Fecha y hora de ejecucion: 2026-07-04 17:58:33
+Archivo procesado: ../data/prestamos_biblioteca_100.csv
+Filas leidas: 100
+Filas cargadas: 98
+Filas rechazadas: 2
+Estado final: FINALIZADO_CON_ERRORES
+
+Errores detectados:
+  - id_prestamo 5099: total_multa incorrecto (40.0 != 70.0)
+  - id_prestamo 5002: id_prestamo duplicado
